@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daily Digest</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            font-family: Arial, sans-serif;
+            color: #333333;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 30px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: #1f2937;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .header p {
+            margin-top: 8px;
+            color: #d1d5db;
+        }
+
+        .section {
+            padding: 25px 30px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .section h2 {
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .weather {
+            background: #f0f9ff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .temperature {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .news-item {
+            margin-bottom: 20px;
+        }
+
+        .news-item h3 {
+            margin-bottom: 6px;
+            font-size: 17px;
+        }
+
+        .news-item p {
+            color: #666666;
+            line-height: 1.5;
+        }
+
+        .news-item a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .quote {
+            background: #f9fafb;
+            padding: 20px;
+            border-left: 4px solid #2563eb;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .author {
+            margin-top: 10px;
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        .footer {
+            padding: 20px;
+            text-align: center;
+            color: #777777;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>🌅 Daily Digest</h1>
+            <p>{{ date }}</p>
+        </div>
+
+
+        <!-- WEATHER -->
+        <div class="section">
+
+            <h2>🌤️ Today's Weather</h2>
+
+            <div class="weather">
+
+                <strong>{{ weather_city }}</strong>
+
+                <div class="temperature">
+                    {{ temperature }}°C
+                </div>
+
+                <div>
+                    {{ weather_condition }}
+                </div>
+
+                <p>
+                    Feels like: {{ feels_like }}°C<br>
+                    Humidity: {{ humidity }}%
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- NEWS -->
+        <div class="section">
+
+            <h2>📰 Top News</h2>
+
+            {{ news_items }}
+
+        </div>
+
+
+        <!-- QUOTE -->
+        <div class="section">
+
+            <h2>💡 Motivation</h2>
+
+            <div class="quote">
+
+                "{{ quote }}"
+
+                <div class="author">
+                    — {{ quote_author }}
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <div class="footer">
+            Have a productive day! 🚀
+        </div>
+
+    </div>
+
+</body>
+
+</html>
